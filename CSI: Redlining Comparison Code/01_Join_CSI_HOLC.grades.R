@@ -63,9 +63,9 @@ label_geom <- census2019_sf_bg[,which(colnames(census2019_sf_bg) %in% label_geom
 
 # Access the CSI scores
 # Used in CSI analysis.
-##community_severance_scores <- readRDS(paste0(main_folder, "Data Test/", "comm_sev_fa_scores_SF_081826_eta011_rank2_sf", "_dta_us.rds"))
+##community_severance_scores <- readRDS(paste0(main_folder, "Data Test/", "comm_sev_fa_scores_SF_eta075_r2", "_dta_us.rds"))
 
-# Created in running Final a_01 through a_09.
+# Created in running Final a_01 through a_09, and a_10 through a_13.
 community_severance_scores <- readRDS(paste0(main_folder, generated.folder.CSI, "comm_sev_fa_scores_SF_", name_short, "_dta_us.rds"))
 
 

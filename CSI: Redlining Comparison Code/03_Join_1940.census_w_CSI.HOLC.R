@@ -6,7 +6,7 @@ library(ggplot2)
 library("patchwork") 
 
 # The purpose of this R document is to assign each 2019 block group the 1940 census tract 
-  # values for the tract that takes up the largest area.
+  # values through area-weighted spatial interpolation.
 ### Updated December 5, 2026 per revision.
 
 ## the map demonstrates overlap between two census groups 

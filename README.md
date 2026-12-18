@@ -71,18 +71,16 @@ Used for combining the CSI with the HOLC and 1940 census data.
 ### Code and data generated stored at Finals/CSI/Redlining Comparison Code/ (file name - short description)
 scripts 01-03 are meant to be run together in one session.
 
-#### 01_Join_CSI_HOLC.grades.R - Assigns each 2019 block group with an HOLC grade and CSI value
+#### 01_Join_CSI_HOLC.grades.R - Assigns each 2019 block group with an HOLC grade and CSI
 
 #### 02_1940_census_data_prep.R - Preps the 1940 census data
 
 #### 03_Join_1940.census_w_CSI.HOLC.R - Assigns the 2019 block groups (with HOLC grades and CSI values) 1940 census demographics
 HOLC.CSI.1940Census_dta_us.rds - should be in the generated folder
 
-#### 04_BoundedComparison_ps.model.R - Conducts main analysis (propensity score score analysis and matching)
+#### 04_Matching.IPTW_Analysis_Updated.R - Conducts main analysis (propensity score score analysis and matching) as well as the IPTW and Thin-Plate Regression Spline Basis of Coordinates (X, Y) sensitivity analysis
 
-#### Sensativity.Analysis_05_IPTW_R - Conducts IPTW sensitivity analysis
-
-#### Sensitivity.Analysis_01_Join_CSI_HOLC.grades_Examines.01.R - Replaces 01_Join_CSI_HOLC.grades.R to create the dataset used in the HOLC grade adjustment sensativity analysis
+#### Sensitivity.Analysis_01_Join_CSI_HOLC.grades_Examines.01.R - Replaces 01_Join_CSI_HOLC.grades.R to create the dataset used in the HOLC grade adjustment sensitivity analysis (Replace 01 above to run)
 
 #### Map.Script.R - Creates a map of the CSI and the 1940 socio-demographic variables - population density and "non-white" population.
 

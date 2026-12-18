@@ -4,7 +4,8 @@
 
 ## CSI Folder (Community Severance Index) Finals/CSI/
 Creates the Community Severance Index (CSI) for San Francisco, using the methodology of Benavides et. al.  The original code can be found here: https://github.com/jaime-benavides/community_severance_us/tree/main. 
-Benavides, J., Usmani, S., Kumar, V., & Kioumourtzoglou, M.-A. (2024). Development of a community severance index for urban areas in the United States: A case study in New York City. Environment International, 185, 108526. https://doi.org/10.1016/j.envint.2024.108526
+
+(Benavides, J., Usmani, S., Kumar, V., & Kioumourtzoglou, M.-A. (2024). Development of a community severance index for urban areas in the United States: A case study in New York City. Environment International, 185, 108526. https://doi.org/10.1016/j.envint.2024.108526)
 
 To run the code, you need to download PCPhelpers (https://github.com/Columbia-PRIME/PCPhelpers) and pcpr (https://github.com/Columbia-PRIME/pcpr dev branch most updated March 2025) from github before running the models.
 Functions and packages folders are from Benavides et. al.

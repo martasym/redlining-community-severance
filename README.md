@@ -12,7 +12,8 @@ package citations are documented in the following files:
 
 - [CSI_package_citations.md](CSI_package_citations.md):
   Community Severance Index (CSI) construction.
-- [Redlining_package_citations.md](Redlining_package_citations.md): Association analysis.
+- [Redlining_package_citations.md](Redlining_package_citations.md):
+  Association analysis.
 
 ## CSI Folder (Community Severance Index) Finals/CSI/
 Creates the Community Severance Index (CSI) for San Francisco, using the methodology of Benavides et. al.  The original code can be found here: https://github.com/jaime-benavides/community_severance_us/tree/main. 
@@ -128,6 +129,8 @@ The University of Richmond's data set: https://dsl.richmond.edu/panorama/redlini
 
 #### 1940 Census Data 
 IPUMS 1940 Census data from https://www.nhgis.org/
+
+(Jonathan Schroeder, David Van Riper, Steven Manson, Grace Cooper, Zachary Krause, Tracy Kugler, Tsu Zhu, and Steven Ruggles. IPUMS National Historical Geographic Information System: Version 21.0 [dataset]. Minneapolis, MN: IPUMS. 2026. http://doi.org/10.18128/D050.V21.0)
 
 For this code, download two datasets as follows.
 

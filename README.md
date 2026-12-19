@@ -8,7 +8,9 @@ Creates the Community Severance Index (CSI) for San Francisco, using the methodo
 (Benavides, J., Usmani, S., Kumar, V., & Kioumourtzoglou, M.-A. (2024). Development of a community severance index for urban areas in the United States: A case study in New York City. Environment International, 185, 108526. https://doi.org/10.1016/j.envint.2024.108526)
 
 To run the code, you need to download PCPhelpers (https://github.com/Columbia-PRIME/PCPhelpers) and pcpr (https://github.com/Columbia-PRIME/pcpr dev branch most updated March 2025) from github before running the models.
-Functions and packages folders are from Benavides et. al.
+Functions and packages folders are from Benavides et. al. The R packages required for CSI construction are listed in packages_to_load.R, which installs missing packages and loads the packages for analysis.
+
+The corresponding software versions and recommended package citations are provided in CSI_package_citations.md.
 
 ### Code and data generated stored at CSI/Generated/ (file name - short description)
 Data preparation (data_prep) list including tables/figures: (code can be found at CSI/CSI Code/)

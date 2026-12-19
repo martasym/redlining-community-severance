@@ -140,10 +140,10 @@ Second dataset: 1. Population (Source code: NT1 - NHGIS code: BUB), 2. Employed 
 ### Further Images (script located in the "Figures" folder)
 
 #### No.Lined_All.Thresholds_Figures_Part.1.R
-Prepares Love Plots and Propensity Score Overlap Figures for the sensitivity analysis regarding the evaluation of the association between HOLC grading and CSI, dependent on different "No-Lined" thresholds
+Prepares Love Plots and Propensity Score Overlap Figures for the sensitivity analysis regarding the evaluation of the association between HOLC grading and CSI, dependent on different "No-Lined" thresholds; Creates summary statistics for minimum, first quartile, and median thresholds)
 
 #### NoLined.Thresholds_final.graphics_No.Lined_All.Thresholds_Figures_Part.2.R
-Combines plots prepared in Part 1 above into publication-ready graphics.
+Combines plots prepared in Part 1 above into publication-ready graphics (for the minimum, first quartile, and median thresholds)
 
 #### Propensity.Score.Overlap_Covariate.Balance_Images.R
 

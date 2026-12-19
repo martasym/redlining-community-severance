@@ -1,6 +1,18 @@
 # redlining-community-severance
 
-## This is the code required to reproduce the results, tables, and figures in the study: The Association Between Redlining and Community Severance in San Francisco.
+This repository contains the code used to generate the results,
+tables, and figures presented in the study
+*The Association Between Redlining and Community Severance
+in San Francisco*.
+
+## Software and Package Citations
+
+R software versions, installed package versions, and recommended
+package citations are documented in the following files:
+
+- [CSI_package_citations.md](CSI_package_citations.md):
+  Community Severance Index (CSI) construction.
+- [Redlining_package_citations.md](Redlining_package_citations.md):
 
 ## CSI Folder (Community Severance Index) Finals/CSI/
 Creates the Community Severance Index (CSI) for San Francisco, using the methodology of Benavides et. al.  The original code can be found here: https://github.com/jaime-benavides/community_severance_us/tree/main. 
@@ -9,8 +21,6 @@ Creates the Community Severance Index (CSI) for San Francisco, using the methodo
 
 To run the code, you need to download PCPhelpers (https://github.com/Columbia-PRIME/PCPhelpers) and pcpr (https://github.com/Columbia-PRIME/pcpr dev branch most updated March 2025) from github before running the models.
 Functions and packages folders are from Benavides et. al. The R packages required for CSI construction are listed in packages_to_load.R, which installs missing packages and loads the packages for analysis.
-
-The corresponding software versions and recommended package citations are provided in CSI_package_citations.md.
 
 ### Code and data generated stored at CSI/Generated/ (file name - short description)
 Data preparation (data_prep) list including tables/figures: (code can be found at CSI/CSI Code/)
@@ -42,6 +52,18 @@ barrier_sp_units_sf.rds - barrier factor from both sources for each census block
 
 #### a_09_put_together_inputs_to_csi_sf.R - create dataframe containing all the necessary inputs to estimate community severance index
 community_severance_sf_input_data.rds - input data for community severance index estimation
+
+#### 10_grid_search_cv_new_sf.R -- Finds the best PCP solution by cross-validation
+  (input saved data from a_09)
+  Tests rank 1–6 × eta by Monte Carlo cross-validation; Round 1: eta 0.01–0.10; then zooms around the best eta (window ± 2 steps, 9 etas); Stops when error improves < 1% or after 8 rounds; Keeps solutions with S sparsity ≤ 0.99, takes the lowest CV error (rule A)
+
+#### 11_ruleA_top10_table.R -- Ranks the solutions 
+  Reads script 10's log, keeps the final round, sparsity ≤ cap; Orders solutions by CV relative error and writes the first 10 - Labels position 1; Labels the best next rank solution (rank 2 for the San Francisco CSI)
+
+#### 12_ruleA_top10_table.R -- Ranks the solutions 
+  Runs PCP for each rank and eta listed in SETTINGS; Conducts Factor analysis (varimax) on the low-rank matrix L; Sets the CSI to be the first factor, sign set so higher = more severance, rescaled 0–1; Saves scores, the .rds used by the redlining analysis, loadings and the loadings figure.
+
+
 
 ### Data (data) list (from Benavides et. al.)
 

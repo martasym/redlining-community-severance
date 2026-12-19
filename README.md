@@ -12,7 +12,7 @@ package citations are documented in the following files:
 
 - [CSI_package_citations.md](CSI_package_citations.md):
   Community Severance Index (CSI) construction.
-- [Redlining_package_citations.md](Redlining_package_citations.md):
+- [Redlining_package_citations.md](Redlining_package_citations.md): Association analysis.
 
 ## CSI Folder (Community Severance Index) Finals/CSI/
 Creates the Community Severance Index (CSI) for San Francisco, using the methodology of Benavides et. al.  The original code can be found here: https://github.com/jaime-benavides/community_severance_us/tree/main. 
@@ -105,13 +105,16 @@ scripts 01-03 are meant to be run together in one session.
 HOLC.CSI.1940Census_dta_us.rds - should be in the generated folder
 
 #### 04_Matching.IPTW_Analysis_Updated.R - Conducts main analysis (propensity score score analysis and matching) as well as the IPTW and Thin-Plate Regression Spline Basis of Coordinates (X, Y) sensitivity analysis
+Uses HOLC.CSI.1940Census_dta_us.rds (in the generated folder) created in 03_Join... above
 
 #### Sensitivity.Analysis_01_Join_CSI_HOLC.grades_Examines.01.R - Replaces 01_Join_CSI_HOLC.grades.R to create the dataset used in the HOLC grade adjustment sensitivity analysis (Replace 01 above to run)
 
 #### Map.Script.R - Creates a map of the CSI and the 1940 socio-demographic variables - population density and "non-white" population.
 
+
+
 ### Data
-CSI index created above - located in Finals/CSI/Generated/
+Uses the CSI index created above - located in Finals/CSI/Generated/
 
 #### SF geography
 Defines spatial context. Produced by the Metropolitan Transportation Commission: (https://www.arcgis.com/home/item.html?id=15e88533ab3c488a853ed32a438ad4c4)
@@ -132,6 +135,21 @@ First dataset: 1. Population by Race (Source code: NT2 - NHGIS code: BUQ), 2. Na
 
 
 Second dataset: 1. Population (Source code: NT1 - NHGIS code: BUB), 2. Employed Persons by Sex (Source code: NT11 - NHGIS code: BUD), 3. Total Occupied Dwelling Units (Source code: NT12 - NHGIS code: BUE), 4. Foreign Born White Population by Sex (Source code: NT13 - NHGIS code: BUF), 5. Total Dwelling Units (Source code: NT26 - NHGIS code: BU1), 6. Median Value of Homes for Which Value was Reported (Source code: NT36 - NHGIS code: BVC), 7. Median Gross Monthly Rent (Source code: NT42 - NHGIS code: BVJ), 8. Dwelling Units by State of Repair (Source code: NT43 - NHGIS code: BVK).
+
+
+### Further Images (script located in the "Figures" folder)
+
+#### No.Lined_All.Thresholds_Figures_Part.1.R
+Prepares Love Plots and Propensity Score Overlap Figures for the sensitivity analysis regarding the evaluation of the association between HOLC grading and CSI, dependent on different "No-Lined" thresholds
+
+#### NoLined.Thresholds_final.graphics_No.Lined_All.Thresholds_Figures_Part.2.R
+Combines plots prepared in Part 1 above into publication-ready graphics.
+
+#### Propensity.Score.Overlap_Covariate.Balance_Images.R
+
+Conducts the main analysis 04_Matching.IPTW_Analysis_Updated.R (propensity score estimation, nearest-neighbor matching, covariate balance assessment, and outcome regression), as well as the sensitivity analyses of IPTW and thin-plate regression spline sensitivity analyses. Produces all corresponding tables and figures found in the manuscruipt, including matching diagnostics, propensity score distribution figures, Love plots, and IPTW weight distribution figures.
+
+
 
 
 

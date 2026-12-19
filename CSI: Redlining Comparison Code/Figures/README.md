@@ -6,4 +6,4 @@ Prepares Love Plots and Propensity Score Overlap Figures for the sensitivity ana
 Combines plots prepared in Part 1 above into publication-ready graphics.
 
 ### Propensity.Score.Overlap_Covariate.Balance_Images.R
-Conducts the main analysis 04_Matching.IPTW_Analysis_Updated.R (propensity score estimation, nearest-neighbor matching, covariate balance assessment, and outcome regression), as well as the sensitivity analyses of IPTW and thin-plate regression spline sensitivity analyses. Produces all corresponding tables and figures found in the manuscruipt, including matching diagnostics, propensity score distribution figures, Love plots, and IPTW weight distribution figures.
+Conducts the main analysis 04_Matching.IPTW_Analysis_Updated.R (propensity score estimation, nearest-neighbor matching, covariate balance assessment, and outcome regression), as well as the sensitivity analyses of IPTW and thin-plate regression spline sensitivity analyses. Produces all corresponding tables and figures found in the manuscript, including matching diagnostics, propensity score distribution figures, Love plots, and IPTW weight distribution figures.

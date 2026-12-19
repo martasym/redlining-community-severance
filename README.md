@@ -70,27 +70,33 @@ community_severance_sf_input_data.rds - input data for community severance index
 
 #### The Smart Location Database 
 A nationwide geographic data resource for measuring location efficiency - SmartLocationDatabase.gdb - https://www.epa.gov/smartgrowth/smart-location-mapping#SLD - data/raw/geometry/
+(U.S. Environmental Protection Agency. (2021). Smart Location Database (Version 3.0). https://catalog.data.gov/dataset/smart-location-database)
 
 #### SF geography
 Defines spatial context. Produced by the Metropolitan Transportation Commission: https://www.arcgis.com/home/item.html?id=15e88533ab3c488a853ed32a438ad4c4#overview 
 Uses San Francisco code 075
+(Metropolitan Transportation Commission. (2021). Bay Area county boundaries. ArcGIS Online. https://www.arcgis.com/home/item.html?id=15e88533ab3c488a853ed32a438ad4c4)
 
 #### road infrastructure
 
 ##### OSM data
 california-190101.osm.pbf - downloaded from geofabrik (search california) (https://download.geofabrik.de/north-america/us/california.html) (1.4Gb). - (from the raw directory index -  January 2019)
+(OpenStreetMap contributors. (2019). OpenStreetMap data: California (January 1, 2019 snapshot). Geofabrik. https://download.geofabrik.de/north-america/us/california.html)
 
 ##### FAF 5 Network
 FAF5Network.gdb - downloaded from faf 5 model - Freight Analysis Framework 5.0 Model Network Database - https://geodata.bts.gov/datasets/9343414b46794fb8be9867db2d1ccb75/about - data/raw/geometry
+(U.S. Department of Transportation, Bureau of Transportation Statistics (BTS), Federal Highway Administration (FHWA). (2017). Freight Analysis Framework, FAF5. https://doi.org/10.21949/1529116)
 
 ##### traffic activity
 ESRI traffic counts
 traffic intensity data from ESRI database - https://demographics5.arcgis.com/arcgis/rest/services/USA_Traffic_Counts/MapServer/0 - downloaded at a_03_prep_traffic.R and stored at data/generated/ as traffic_counts_esri.rds (can also find in Finals/pulledData/)
+(Esri. (n.d.). USA Traffic Counts. ArcGIS REST Services. https://demographics5.arcgis.com/arcgis/rest/services/USA_Traffic_Counts/MapServer/0)
 
 FHWA traffic intensity - https://geo.dot.gov/server/rest/services/Hosted/HPMS_FULL_NY_2019/FeatureServer/0 - downloaded at a_03_prep_traffic.R and stored at data/generated/ as aadt_ca_2019.rds (can also find in Finals/pulledData/)
+(U.S. Department of Transportation, Federal Highway Administration. (2019). Highway Performance Monitoring System (HPMS): 2019 data. https://geo.dot.gov/server/rest/services/Hosted/HPMS_FULL_NY_2019/FeatureServer/0)
 
 Traffic co2 emissions at census block group from darte - DARTE_v2.gdb - downloaded from https://daac.ornl.gov/CMS/guides/CMS_DARTE_V2.html - stored at data/generated/ 
-
+(Gately, C., Hutyra, L. R., & Wing, I. S. (2019). DARTE Annual On-road CO₂ Emissions on a 1-km Grid, Conterminous USA, V2, 1980–2017. ORNL DAAC. https://doi.org/10.3334/ORNLDAAC/1735)
 
 ## CSI/ Redlining Comparison Code Folder - Finals/CSI/Redlining Comparison Code/
 Used for combining the CSI with the HOLC and 1940 census data.
